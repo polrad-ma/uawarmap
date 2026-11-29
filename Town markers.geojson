@@ -2690,7 +2690,7 @@
       "type": "Feature",
       "properties": {
         "name": "Novomykhailivka",
-        "color": "blue",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
