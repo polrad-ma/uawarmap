@@ -2426,8 +2426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.72687911987305,
-          49.41052644632647
+          37.72842407226563,
+          49.41007968889129
         ]
       }
     },
@@ -3027,7 +3027,7 @@
         "type": "Point",
         "coordinates": [
           37.40741729736329,
-          48.55740943670997
+          48.55786390423254
         ]
       }
     },
@@ -3215,7 +3215,7 @@
       "type": "Feature",
       "properties": {
         "name": "Sviatohorivka",
-        "color": "blue",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -5248,6 +5248,1896 @@
         "coordinates": [
           37.18769073486329,
           50.23633609388816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chervona Krynytsia",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.88718414306641,
+          47.60454268620883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yurkivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.66402435302735,
+          47.64804343563359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tavriiske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.69629669189454,
+          47.65532858402682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Malokaterynivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.24860382080079,
+          47.662843941805605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kushuhum",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.21392822265626,
+          47.71022357510538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Balabyne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.21804809570313,
+          47.74417174528967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novoboikivske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.477428436279304,
+          47.63219762081366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mahdalynivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.45339584350587,
+          47.643880037404706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zapasne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.533561706542976,
+          47.64839037050667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Komyshuvakha",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5239486694336,
+          47.71391968715959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zarichne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5788803100586,
+          47.69104578658821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zhovtenke",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5953598022461,
+          47.70213741604928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Liubimivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.63861846923829,
+          47.68850362252607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dolynka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.01558685302735,
+          47.70583410155587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rivne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0348129272461,
+          47.7179620095584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nechaivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.20595932006837,
+          47.85717253211017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zarichne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.18364334106446,
+          47.85348659214396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Herasymivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.17248535156251,
+          47.87905240435576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pishchane",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.177806854248054,
+          47.864889120306664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ostapivske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.20321273803712,
+          47.881642830188845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Andriivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.19480133056641,
+          47.89919674684714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bratske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.16235733032227,
+          47.89672229265959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vidradne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.24784469604493,
+          47.90587142877758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hai",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.28543853759766,
+          47.917377480011886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novooleksandrivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.32680892944337,
+          47.91507647442542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oleksiivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.39684677124024,
+          47.918527944431844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dobropasove",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.28423690795899,
+          47.97636330119124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oleksandrivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.23977661132813,
+          47.97119179978543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pokrovske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.231708526611335,
+          47.98360253304243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novoskeliuvate",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.19188308715821,
+          47.9383119284456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pysantsi",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.185531616210945,
+          47.94843104036793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bohodarivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.21454238891602,
+          47.95452454972844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kolomiitsy",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3424301147461,
+          47.96544507965396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tykhe",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.365776062011726,
+          47.968548387942896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vovche",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.38946533203126,
+          47.942681787965306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Orestopil",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.45298004150391,
+          47.95774347215711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Velykomikhailivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.475639343261726,
+          47.96831851964921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sosnivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.50121688842774,
+          47.92957110126545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khoroshe",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.52181625366212,
+          47.93486177843318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vorone",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5427589416504,
+          47.92784576341724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novoselivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.53366088867188,
+          47.95647891940466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sichneve",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.58842086791993,
+          47.945786463687185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maliivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.618976593017585,
+          47.92105887610723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Voskresenka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.64558410644532,
+          47.954869443866365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oleksandrohrad",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.60421371459962,
+          47.976822965139796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lisne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.53623580932618,
+          47.99290862526139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tolstoi",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.68661117553712,
+          48.03769224746972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hrushivske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.71201705932618,
+          48.045840978308576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novokhatske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.684894561767585,
+          48.06224929839448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zelenyi Hai",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.65056228637696,
+          48.06982060571869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ivanivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.63785934448243,
+          48.09917756303407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.860675811767585,
+          48.193442092287306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kryvorizhzhia",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.91749572753907,
+          48.442867323444936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lyman",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.86084747314454,
+          48.41450467963359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novomarivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.86187744140626,
+          48.427833676575986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zavydo-Kudasheve",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.94169998168946,
+          48.46347441059377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novokryvorizhzhia",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.896896362304695,
+          48.48748647988415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Raksha",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.98135375976563,
+          48.47565256743914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Virivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.97912216186524,
+          48.48418691650475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kurytsyne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.99594497680665,
+          48.56354440378376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vesela Hora",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.12194442749024,
+          48.6197469330911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samarske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.107353210449226,
+          48.633929605122965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novopavlivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.03783035278321,
+          48.58024137783826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stepanivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.02426910400391,
+          48.61134891293679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samyilivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.99337005615235,
+          48.588644570923776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novodonetske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.97998046875001,
+          48.633362374769604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novoiavlenka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.20262527465821,
+          48.6381269115359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Varvarivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.313861846923835,
+          48.643911815538644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rohanske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.34613418579102,
+          48.643117848389004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Staroraiske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.44638442993165,
+          48.60794391219811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Druzhkivske",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.59057998657227,
+          48.63404305042839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Semenivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.65031814575196,
+          48.667498278962256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BIlokuzmynivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67555236816407,
+          48.65525283875479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vasylisvka Pustosh",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.699413299560554,
+          48.76014956607818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Starodubivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.791252136230476,
+          48.89022943621114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brusivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.78232574462891,
+          48.909187664340855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Staryi Karavan",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.781810760498054,
+          48.922273672980424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dibrova",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.854423522949226,
+          48.91855127802888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ozerne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.895965576171875,
+          48.89812957181126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yampil",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.94883728027344,
+          48.936709428529156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zarichne",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.93613433837891,
+          49.01738247737977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Torske",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.96463012695313,
+          49.01445529346132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Myrne",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.927894592285156,
+          49.06824293905111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kolodiazi",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.882404327392585,
+          49.08522234388642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stavky",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.82833099365235,
+          49.04833253853693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Drobysheve",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.723617553710945,
+          49.04011858133584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shandryholove",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.72207260131837,
+          49.10095965337656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novoselivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.690658569335945,
+          49.0711669588361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zelena Dolyna",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.810821533203125,
+          49.13006052488493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Serednje",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.70816802978516,
+          49.1248932771296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nove",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.83931732177735,
+          49.16419575467542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ridkodub",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.80189514160157,
+          49.185293931736275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novyi Myr",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.82884597778321,
+          49.21927898403559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zapadane",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61615753173829,
+          49.82070810722465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Velyka Shapkivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.52191543579102,
+          49.770732826556014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kutkivka",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.593498229980476,
+          49.87372959835784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dovhenke",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.63083457946778,
+          49.88810953139451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fyholivka",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7018165588379,
+          49.899831537777416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Petro-Ivanivka",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.69349098205567,
+          49.9279637875357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rivnopillia",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.31582260131837,
+          47.744518041148524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yablukove",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.32543563842774,
+          47.72823964536174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nove",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.38706207275391,
+          47.75225138174104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novouspenivske",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.391010284423835,
+          47.738515253481545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vidradne",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.85604095458985,
+          47.973145538967444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahatyr",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.9382667541504,
+          47.992563985102464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zelenyi Kut",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.89775466918946,
+          48.02207981153651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novoukrainka",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.86788558959962,
+          48.0294274293825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oleksiivka",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.95714950561524,
+          48.01484597719539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rozlyv",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.00109481811524,
+          47.97153658265933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Andriivka",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.053451538085945,
+          48.02230944044895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kostiantinopil",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.038688659667976,
+          48.001868461482424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ulakly",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.089672088623054,
+          47.99566566366937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Horikhove",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.917839050292976,
+          48.09986541577278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Troitske",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.94401741027833,
+          48.10404965497922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bohdanivka",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.9646167755127,
+          48.09115193437977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Preobrazhenka",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.98186874389649,
+          48.115568882471884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kotliarivka",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.93294525146485,
+          48.141692482218964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shevchenko",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.10632324218751,
+          48.385214184443825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vodianske",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.10426330566407,
+          48.408123751986835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Svitle",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.11679458618165,
+          48.40322356763371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Matiasheve",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.06426620483399,
+          48.40857955908772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Popasne",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.70293235778809,
+          48.595002815362356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zakitne",
+        "color": "red",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.95827865600587,
+          48.898016721521174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Terny",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.959651947021484,
+          49.09230475052839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yampolivka",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.95587539672852,
+          49.0711669588361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ivanivka",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9478931427002,
+          49.110006347382345
         ]
       }
     }

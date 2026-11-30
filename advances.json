@@ -5422,5 +5422,40 @@
       "ru": 148250.01284066943,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1796036902696",
+    "date": "2026-11-30",
+    "time": "12:08:22",
+    "text_en": "The AFU are conducting attacks to reduce Russian presence on the flanks of Orikhiv",
+    "text_ru": "ВСУ проводят атаки для уменшения российского присутствия на флангах Орехова",
+    "text": "The AFU are conducting attacks to reduce Russian presence on the flanks of Orikhiv",
+    "side": "ua",
+    "advanceType": "normal",
+    "areaChange": 36.84,
+    "areaEffects": [
+      {
+        "side": "ua",
+        "value": 36.84
+      }
+    ],
+    "areaDisplay": "+36.84 km²",
+    "areaColor": "blue",
+    "focus": {
+      "south": 47.49308072945064,
+      "west": 35.60256958007813,
+      "north": 47.63948497925488,
+      "east": 36.02554321289063
+    },
+    "polygonFids": [
+      "p-1796036707320-i49cggocul",
+      "p-1796036761210-0obe0r3xc1qd",
+      "p-1796036787218-db2gqi4k035"
+    ],
+    "snapshot": "history/advances/adv-1796036902696.json",
+    "beforeAreas": {
+      "ru": 148250.01284066943,
+      "ua": 22780.586973376816
+    }
   }
 ]
