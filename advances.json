@@ -5391,39 +5391,6 @@
     }
   },
   {
-    "id": "adv-1795974986423",
-    "date": "2026-11-29",
-    "time": "18:56:26",
-    "text_en": "The main part of Kostiantinivka is virtually controlled by the RuAF",
-    "text_ru": "Основная часть Константиновки по сути под контролем ВС РФ",
-    "text": "The main part of Kostiantinivka is virtually controlled by the RuAF",
-    "side": "ru",
-    "advanceType": "normal",
-    "areaChange": 6.26,
-    "areaEffects": [
-      {
-        "side": "ru",
-        "value": 6.26
-      }
-    ],
-    "areaDisplay": "+6.26 km²",
-    "areaColor": "red",
-    "focus": {
-      "south": 48.53013391358619,
-      "west": 37.61529922485352,
-      "north": 48.56166990945431,
-      "east": 37.705163955688484
-    },
-    "polygonFids": [
-      "p-1795974904557-y2jjf8y7nol"
-    ],
-    "snapshot": "history/advances/adv-1795974986423.json",
-    "beforeAreas": {
-      "ru": 148250.01284066943,
-      "ua": 22780.586973376816
-    }
-  },
-  {
     "id": "adv-1796036902696",
     "date": "2026-11-30",
     "time": "12:08:22",
