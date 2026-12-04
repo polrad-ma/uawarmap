@@ -3860,7 +3860,7 @@
       "type": "Feature",
       "properties": {
         "name": "Novoheorhiivka",
-        "color": "red",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -3920,7 +3920,7 @@
       "type": "Feature",
       "properties": {
         "name": "Ternove",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
@@ -3935,7 +3935,7 @@
       "type": "Feature",
       "properties": {
         "name": "Berezove",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
@@ -3950,7 +3950,7 @@
       "type": "Feature",
       "properties": {
         "name": "Kalynivske",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
@@ -3965,7 +3965,7 @@
       "type": "Feature",
       "properties": {
         "name": "Verbove",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
@@ -4025,7 +4025,7 @@
       "type": "Feature",
       "properties": {
         "name": "Pryvillia",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {

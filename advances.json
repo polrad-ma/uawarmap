@@ -5424,5 +5424,38 @@
       "ru": 148250.01284066943,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1796395014081",
+    "date": "2026-12-04",
+    "time": "15:36:54",
+    "text_en": "Operation \"Whale\"",
+    "text_ru": "Операция \"Кит\"",
+    "text": "Operation \"Whale\"",
+    "side": "ua",
+    "advanceType": "normal",
+    "areaChange": 47.52,
+    "areaEffects": [
+      {
+        "side": "ua",
+        "value": 47.52
+      }
+    ],
+    "areaDisplay": "+47.52 km²",
+    "areaColor": "blue",
+    "focus": {
+      "south": 47.806237299963335,
+      "west": 36.26655578613282,
+      "north": 47.951305426762616,
+      "east": 36.66412353515626
+    },
+    "polygonFids": [
+      "p-1796394914152-qccosodowy"
+    ],
+    "snapshot": "history/advances/adv-1796395014081.json",
+    "beforeAreas": {
+      "ru": 148250.01284066943,
+      "ua": 22780.586973376816
+    }
   }
 ]
