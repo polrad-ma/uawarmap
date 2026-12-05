@@ -1055,7 +1055,7 @@
       "type": "Feature",
       "properties": {
         "name": "Kamianske",
-        "color": "gray",
+        "color": "red",
         "shape": "circle"
       },
       "geometry": {
@@ -1070,7 +1070,7 @@
       "type": "Feature",
       "properties": {
         "name": "Plavni",
-        "color": "gray",
+        "color": "red",
         "shape": "circle"
       },
       "geometry": {
@@ -1970,7 +1970,7 @@
       "type": "Feature",
       "properties": {
         "name": "Dovzhanka",
-        "color": "red",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -1985,7 +1985,7 @@
       "type": "Feature",
       "properties": {
         "name": "Vilkhuvatka",
-        "color": "red",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -2000,7 +2000,7 @@
       "type": "Feature",
       "properties": {
         "name": "Zarubynka",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
@@ -2015,7 +2015,7 @@
       "type": "Feature",
       "properties": {
         "name": "Dovhenke",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
@@ -4505,7 +4505,7 @@
       "type": "Feature",
       "properties": {
         "name": "Prymorske",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {

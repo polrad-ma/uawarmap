@@ -5458,3 +5458,37 @@
       "ua": 22780.586973376816
     }
   },
+  {
+    "id": "adv-1796485872104",
+    "date": "2026-12-05",
+    "time": "16:51:12",
+    "text_en": "Change of the situation in Dachne",
+    "text_ru": "Изменение ситуации в Дачном",
+    "text": "Change of the situation in Dachne",
+    "side": "ua",
+    "advanceType": "normal",
+    "areaChange": 6.44,
+    "areaEffects": [
+      {
+        "side": "ua",
+        "value": 6.44
+      }
+    ],
+    "areaDisplay": "+6.44 km²",
+    "areaColor": "blue",
+    "focus": {
+      "south": 48.00347647251439,
+      "west": 36.745834350585945,
+      "north": 48.075555703131066,
+      "east": 36.924362182617195
+    },
+    "polygonFids": [
+      "p-1796485814401-k2mzutcqthn"
+    ],
+    "snapshot": "history/advances/adv-1796485872104.json",
+    "beforeAreas": {
+      "ru": 148250.01284066943,
+      "ua": 22780.586973376816
+    }
+  }
+]
