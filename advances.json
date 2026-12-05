@@ -5490,5 +5490,38 @@
       "ru": 148250.01284066943,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1796500358141",
+    "date": "2026-12-05",
+    "time": "20:52:38",
+    "text_en": "Russian forces have now completely secured Vilkhuvatka and Dovzhanka",
+    "text_ru": "ВС РФ полностью заняли Ольховатку и Должанку",
+    "text": "Russian forces have now completely secured Vilkhuvatka and Dovzhanka",
+    "side": "ru",
+    "advanceType": "normal",
+    "areaChange": 13.83,
+    "areaEffects": [
+      {
+        "side": "ru",
+        "value": 13.83
+      }
+    ],
+    "areaDisplay": "+13.83 km²",
+    "areaColor": "red",
+    "focus": {
+      "south": 50.15248625595419,
+      "west": 37.41977691650391,
+      "north": 50.21667811985959,
+      "east": 37.58972167968751
+    },
+    "polygonFids": [
+      "p-1796500200508-65wmoybqect"
+    ],
+    "snapshot": "history/advances/adv-1796500358141.json",
+    "beforeAreas": {
+      "ru": 148250.01284066943,
+      "ua": 22780.586973376816
+    }
   }
 ]

@@ -1055,7 +1055,7 @@
       "type": "Feature",
       "properties": {
         "name": "Kamianske",
-        "color": "red",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -1070,7 +1070,7 @@
       "type": "Feature",
       "properties": {
         "name": "Plavni",
-        "color": "red",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -1286,8 +1286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.0868263244629,
-          47.694050002541715
+          36.09008789062501,
+          47.6942810889081
         ]
       }
     },
@@ -1970,7 +1970,7 @@
       "type": "Feature",
       "properties": {
         "name": "Dovzhanka",
-        "color": "gray",
+        "color": "red",
         "shape": "circle"
       },
       "geometry": {
@@ -1985,7 +1985,7 @@
       "type": "Feature",
       "properties": {
         "name": "Vilkhuvatka",
-        "color": "gray",
+        "color": "red",
         "shape": "circle"
       },
       "geometry": {
@@ -2000,7 +2000,7 @@
       "type": "Feature",
       "properties": {
         "name": "Zarubynka",
-        "color": "blue",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -2015,14 +2015,14 @@
       "type": "Feature",
       "properties": {
         "name": "Dovhenke",
-        "color": "blue",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.533588409423835,
-          50.16703041178267
+          37.53427505493165,
+          50.16711288019972
         ]
       }
     },
@@ -4505,7 +4505,7 @@
       "type": "Feature",
       "properties": {
         "name": "Prymorske",
-        "color": "blue",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
