@@ -1265,7 +1265,7 @@
       "type": "Feature",
       "properties": {
         "name": "Novopavlivka",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {

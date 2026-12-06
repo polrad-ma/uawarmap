@@ -5523,5 +5523,38 @@
       "ru": 148250.01284066943,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1796550282048",
+    "date": "2026-12-06",
+    "time": "10:44:42",
+    "text_en": "Virtually all of Vilne Pole came under Ukrainian control",
+    "text_ru": "Практически все Вольное Поле перешло под контроль ВСУ",
+    "text": "Virtually all of Vilne Pole came under Ukrainian control",
+    "side": "ua",
+    "advanceType": "normal",
+    "areaChange": 2.44,
+    "areaEffects": [
+      {
+        "side": "ua",
+        "value": 2.44
+      }
+    ],
+    "areaDisplay": "+2.44 km²",
+    "areaColor": "blue",
+    "focus": {
+      "south": 47.85832433461556,
+      "west": 36.64009094238282,
+      "north": 47.89246365275569,
+      "east": 36.72763824462891
+    },
+    "polygonFids": [
+      "p-1796550181516-skuwzc7861"
+    ],
+    "snapshot": "history/advances/adv-1796550282048.json",
+    "beforeAreas": {
+      "ru": 148250.01284066943,
+      "ua": 22780.586973376816
+    }
   }
 ]
