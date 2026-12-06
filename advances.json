@@ -5556,5 +5556,38 @@
       "ru": 148250.01284066943,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1796584368764",
+    "date": "2026-12-06",
+    "time": "20:12:48",
+    "text_en": "Russian control zone expands on the Kryvorizhzhia direction",
+    "text_ru": "Зона контроля ВС РФ на Криворожском направлении расширяется",
+    "text": "Russian control zone expands on the Kryvorizhzhia direction",
+    "side": "ru",
+    "advanceType": "normal",
+    "areaChange": 23.8,
+    "areaEffects": [
+      {
+        "side": "ru",
+        "value": 23.8
+      }
+    ],
+    "areaDisplay": "+23.80 km²",
+    "areaColor": "red",
+    "focus": {
+      "south": 48.311742900143095,
+      "west": 36.81312561035157,
+      "north": 48.43147860552225,
+      "east": 37.111129760742195
+    },
+    "polygonFids": [
+      "p-1796584260916-ttxdkd9tjx"
+    ],
+    "snapshot": "history/advances/adv-1796584368764.json",
+    "beforeAreas": {
+      "ru": 148250.01284066943,
+      "ua": 22780.586973376816
+    }
   }
 ]

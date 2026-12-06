@@ -3365,7 +3365,7 @@
       "type": "Feature",
       "properties": {
         "name": "Novohryshine",
-        "color": "gray",
+        "color": "red",
         "shape": "circle"
       },
       "geometry": {
@@ -3380,7 +3380,7 @@
       "type": "Feature",
       "properties": {
         "name": "Shylivka",
-        "color": "gray",
+        "color": "red",
         "shape": "circle"
       },
       "geometry": {
@@ -3395,7 +3395,7 @@
       "type": "Feature",
       "properties": {
         "name": "Yurivka",
-        "color": "blue",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -4715,7 +4715,7 @@
       "type": "Feature",
       "properties": {
         "name": "Kozacha Lopan",
-        "color": "red",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -7138,6 +7138,36 @@
         "coordinates": [
           37.9478931427002,
           49.110006347382345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Turove",
+        "color": "gray",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.14793777465821,
+          50.31039245071915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Makarove",
+        "color": "blue",
+        "shape": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.152057647705085,
+          50.2947130902926
         ]
       }
     }
