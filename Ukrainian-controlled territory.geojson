@@ -4414,6 +4414,14 @@
     },
     {
       "type": "Feature",
+      "properties": {
+        "Name": "Ukrainian-controlled Kharkiv region",
+        "description": "",
+        "tessellate": -1,
+        "extrude": 0,
+        "visibility": -1,
+        "________________": ""
+      },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6540,14 +6548,6 @@
             ]
           ]
         ]
-      },
-      "properties": {
-        "Name": "Ukrainian-controlled Kharkiv region",
-        "description": "",
-        "tessellate": -1,
-        "extrude": 0,
-        "visibility": -1,
-        "________________": ""
       }
     },
     {
