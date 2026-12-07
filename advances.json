@@ -5589,5 +5589,38 @@
       "ru": 148250.01284066943,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1796624403290",
+    "date": "2026-12-07",
+    "time": "07:20:03",
+    "text_en": "Russians are recapturing grounds east of the Zherebets",
+    "text_ru": "ВС РФ отбивают территории восточнее р. Жеребец",
+    "text": "Russians are recapturing grounds east of the Zherebets",
+    "side": "ru",
+    "advanceType": "normal",
+    "areaChange": 6.03,
+    "areaEffects": [
+      {
+        "side": "ru",
+        "value": 6.03
+      }
+    ],
+    "areaDisplay": "+6.03 km²",
+    "areaColor": "red",
+    "focus": {
+      "south": 49.05564519420592,
+      "west": 37.890129089355476,
+      "north": 49.10511796600352,
+      "east": 38.008232116699226
+    },
+    "polygonFids": [
+      "p-1796624280719-iady66pulek"
+    ],
+    "snapshot": "history/advances/adv-1796624403290.json",
+    "beforeAreas": {
+      "ru": 26563.53767651907,
+      "ua": 22780.586973376816
+    }
   }
 ]
