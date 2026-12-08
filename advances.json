@@ -5622,5 +5622,38 @@
       "ru": 26563.53767651907,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1796745387648",
+    "date": "2026-12-08",
+    "time": "16:56:27",
+    "text_en": "The AFU are controlling Vilcha",
+    "text_ru": "ВСУ контролируют Вильчу",
+    "text": "The AFU are controlling Vilcha",
+    "side": "ua",
+    "advanceType": "normal",
+    "areaChange": 15.93,
+    "areaEffects": [
+      {
+        "side": "ua",
+        "value": 15.93
+      }
+    ],
+    "areaDisplay": "+15.93 km²",
+    "areaColor": "blue",
+    "focus": {
+      "south": 50.194484528931746,
+      "west": 36.860160827636726,
+      "north": 50.26783783575824,
+      "east": 37.01362609863282
+    },
+    "polygonFids": [
+      "p-1796745242713-habpqjuo5zv"
+    ],
+    "snapshot": "history/advances/adv-1796745387648.json",
+    "beforeAreas": {
+      "ru": 26563.53767651907,
+      "ua": 22780.586973376816
+    }
   }
 ]
