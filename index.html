@@ -54,7 +54,8 @@ body.sc #adv.bar{left:50%;width:min(900px,calc(100% - 100px))}
 .cmpR{color:#ff4d4d;font-weight:700}.cmpU{color:#2cc8f0;font-weight:700}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--panel);color:var(--tx)}.leaflet-control-zoom a{background:var(--panel)!important;color:var(--tx)!important;border-color:var(--bd)!important}
 #ch{position:absolute;top:50%;left:50%;z-index:900;display:none;pointer-events:none}#ch.on{display:block}#ch i{position:absolute;background:#fff;opacity:.7;box-shadow:0 0 2px #000}#ch i:nth-child(1){width:30px;height:1.5px;left:-15px}#ch i:nth-child(2){height:30px;width:1.5px;top:-15px}
-#wm{position:absolute;inset:0;z-index:750;pointer-events:none;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='160'><text x='10' y='90' font-family='Arial' font-size='22' font-weight='bold' fill='%23fff' fill-opacity='.14' transform='rotate(-25 160 80)'>POLRAD MAPPING</text></svg>")}
+#wm{position:absolute;inset:0;z-index:750;pointer-events:none;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#wm::after{content:"POLRAD MAPPING";display:block;max-width:92%;text-align:center;white-space:nowrap;font:800 clamp(30px,6.2vw,86px)/1 Inter,Arial,sans-serif;letter-spacing:.11em;color:rgba(0,0,0,.38);-webkit-text-stroke:2px rgba(255,255,255,.72);paint-order:stroke fill;text-shadow:0 1px 3px rgba(255,255,255,.18);transform:rotate(-18deg);opacity:.88}
 .shot #tr,.shot #sb,.shot .fp,.shot #wl,.shot .crd,.shot .leaflet-control-container{visibility:hidden}.cx{background:none!important;border:0!important}
 html[data-device=mobile] #side{position:fixed;inset:auto 0 0 0;width:auto;max-height:65dvh;margin:0!important;border:0;border-top:1px solid var(--bd);border-radius:14px 14px 0 0;transform:translateY(100%)}html[data-device=mobile] #side.open{transform:none}
 html[data-device=mobile] #adv.bar{left:8px;right:8px;width:auto;transform:none;bottom:12px}html[data-device=mobile] #ad{width:112px;font-size:12px}html[data-device=mobile] .fp{left:8px;right:8px;top:56px}html[data-device=mobile] #sb{width:calc(100vw - 120px)}html[data-device=mobile] .tbtn{width:42px;height:42px}
@@ -118,21 +119,21 @@ $('cCh').onchange=function(){$('ch').classList.toggle('on',this.checked)};
 $('bRul').innerHTML=ic(I.ruler,15)+'<span data-i="ruler"></span>';$('bDrw').innerHTML=ic(I.pen,15)+'<span data-i="draw"></span>';
 /* ---------- map ---------- */
 var mode=null,dt='pen',size=3,st='solid',COLS=['#e5192d','#2cc8f0','#22b422','#555555','#f5e83a','#8e44ad','#ffffff'],col=COLS[0],hist=[];
-var map=L.map('map',{center:[48,37.75],zoom:7,zoomControl:false,preferCanvas:true,maxZoom:20});
+var map=L.map('map',{center:[48,37.75],zoom:7,zoomControl:false,preferCanvas:true,maxZoom:19});
 L.control.zoom({position:'bottomright'}).addTo(map);L.control.scale({position:'bottomleft'}).addTo(map);
 [['weather',350],['terrain',400],['territory',420],['uaTerritory',430],['overlap',435],['grayZone',440],['adv',445],['infil',448],['towns',450],['forts',460],['fires',465],['cities',470],['compare',480],['dim',205],['grid',455],['tmark',610],['drawings',650],['markers',700]].forEach(function(p){map.createPane(p[0]+'Pane').style.zIndex=p[1]});
 map.getPane('weatherPane').style.pointerEvents='none';map.getPane('weatherPane').style.zIndex=680;var mc=map.getContainer();
 /* basemaps */
 var ESRI='https://server.arcgisonline.com/ArcGIS/rest/services/',TO={updateWhenIdle:true,keepBuffer:2},MT='3DfPOqXTb8mCOrH5TOmM',GK='AIzaSyAGf_KVFEZoVl7P2BDk-NvUxsSPUoAzueU';
 var lblScale=['small','large'].indexOf(store.get('polradLbl_v1'))>=0?store.get('polradLbl_v1'):'normal';$('lbl').value=lblScale;
-var esri=function(p){return L.tileLayer(ESRI+p+'/MapServer/tile/{z}/{y}/{x}',Object.assign({maxNativeZoom:19,maxZoom:20,attribution:'Tiles © Esri'},TO))};
-var BM={esriHybrid:['Esri Hybrid',function(){return L.layerGroup([esri('World_Imagery'),L.tileLayer(ESRI+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',Object.assign(lblScale==='large'?{tileSize:512,zoomOffset:-1,maxNativeZoom:19,maxZoom:20}:lblScale==='small'?{tileSize:128,zoomOffset:1,maxNativeZoom:18,maxZoom:20}:{maxNativeZoom:19,maxZoom:20},TO))])}],
+var esri=function(p){return L.tileLayer(ESRI+p+'/MapServer/tile/{z}/{y}/{x}',Object.assign({maxNativeZoom:19,maxZoom:19,attribution:'Tiles © Esri'},TO))};
+var BM={esriHybrid:['Esri Hybrid',function(){return L.layerGroup([esri('World_Imagery'),L.tileLayer(ESRI+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',Object.assign(lblScale==='large'?{tileSize:512,zoomOffset:-1,maxNativeZoom:19,maxZoom:19}:lblScale==='small'?{tileSize:128,zoomOffset:1,maxNativeZoom:18,maxZoom:19}:{maxNativeZoom:19,maxZoom:19},TO))])}],
 esriSat:['Esri Satellite',function(){return esri('World_Imagery')}],
-maptiler:['MapTiler Hybrid',function(){return L.tileLayer('https://api.maptiler.com/maps/hybrid/256/{z}/{x}/{y}.jpg?key='+MT,Object.assign({maxNativeZoom:19,maxZoom:20,attribution:'© MapTiler © OpenStreetMap contributors'},TO))}],
-sentinel:['Sentinel-2 Cloudless',function(){return L.tileLayer('https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg',{maxNativeZoom:18,maxZoom:20,attribution:'Sentinel-2 cloudless by EOX (s2maps.eu)'})}],
-osm:['OpenStreetMap',function(){return L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',Object.assign({maxNativeZoom:19,maxZoom:20,attribution:'© OpenStreetMap'},TO))}],
-topo:['Topographic',function(){return L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',Object.assign({maxNativeZoom:17,maxZoom:20,attribution:'© OpenTopoMap'},TO))}],
-google:['Google Hybrid',function(){return L.gridLayer.googleMutant({type:'hybrid',maxZoom:20,attribution:'© Google'})}]};
+maptiler:['MapTiler Hybrid',function(){return L.tileLayer('https://api.maptiler.com/maps/hybrid/256/{z}/{x}/{y}.jpg?key='+MT,Object.assign({maxNativeZoom:19,maxZoom:19,attribution:'© MapTiler © OpenStreetMap contributors'},TO))}],
+sentinel:['Sentinel-2 Cloudless',function(){return L.tileLayer('https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg',{maxNativeZoom:18,maxZoom:19,attribution:'Sentinel-2 cloudless by EOX (s2maps.eu)'})}],
+osm:['OpenStreetMap',function(){return L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',Object.assign({maxNativeZoom:19,maxZoom:19,attribution:'© OpenStreetMap'},TO))}],
+topo:['Topographic',function(){return L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',Object.assign({maxNativeZoom:17,maxZoom:19,attribution:'© OpenTopoMap'},TO))}],
+google:['Google Hybrid',function(){return L.gridLayer.googleMutant({type:'hybrid',maxZoom:19,attribution:'© Google'})}]};
 var cur=null,curK=null,bmC={},gP=null,gBad=false;
 function useBase(k){if(cur)map.removeLayer(cur);bmC[k]=bmC[k]||BM[k][1]();cur=bmC[k];map.addLayer(cur);curK=k;$('lblBox').style.display=k==='esriHybrid'?'block':'none';document.querySelectorAll('#bmenu button').forEach(function(b){b.classList.toggle('on',b.dataset.k===k)})}
 function showGm(){$('gm').style.display='flex'}
@@ -326,7 +327,7 @@ function go(a,b,t){map.setView([a,b],Math.max(map.getZoom(),11));clearSm();var d
 $('q').onkeydown=function(e){if(e.key!=='Enter')return;var v=this.value.trim(),m=v.match(/^(-?\d+(?:\.\d+)?)[,\s]+(-?\d+(?:\.\d+)?)$/);if(m)return go(+m[1],+m[2],v);
 if(v.length>2)fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&accept-language='+lang+'&q='+encodeURIComponent(v)).then(function(r){return r.json()}).then(function(r){if(r[0])go(+r[0].lat,+r[0].lon,r[0].display_name.split(',')[0])}).catch(noop)};
 /* ---------- screenshot ---------- */
-function shot(){loadScript('https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js').then(function(){document.body.classList.add('shot');return html2canvas($('mapWrap'),{useCORS:true,backgroundColor:null,logging:false})}).then(function(c){var x=c.getContext('2d');x.font='700 22px sans-serif';x.fillStyle='#fff';x.shadowColor='#000';x.shadowBlur=6;x.fillText('POLRAD MAPPING',16,36);if(VX.stamp&&ADV[ai]&&ADV[ai].date){x.font='700 18px sans-serif';x.fillText(ADV[ai].date.split('-').reverse().join('.'),16,62)}
+function shot(){loadScript('https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js').then(function(){document.body.classList.add('shot');return html2canvas($('mapWrap'),{useCORS:true,backgroundColor:null,logging:false})}).then(function(c){var x=c.getContext('2d');x.font='700 22px sans-serif';x.fillStyle='#fff';x.shadowColor='#000';x.shadowBlur=6;if(VX.stamp&&ADV[ai]&&ADV[ai].date){x.font='700 18px sans-serif';x.fillStyle='#fff';x.strokeStyle='rgba(0,0,0,.65)';x.lineWidth=3;x.strokeText(ADV[ai].date.split('-').reverse().join('.'),16,30);x.fillText(ADV[ai].date.split('-').reverse().join('.'),16,30)}
 var a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='polrad-map-'+Date.now()+'.png';a.click()}).catch(function(){alert('Screenshot failed')}).then(function(){document.body.classList.remove('shot')})}
 /* 3D view removed by request. The map now uses the stable Leaflet 2D renderer only. */
 /* ---------- advances ---------- */
