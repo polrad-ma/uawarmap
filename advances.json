@@ -5655,5 +5655,38 @@
       "ru": 26563.53767651907,
       "ua": 22780.586973376816
     }
+  },
+  {
+    "id": "adv-1797075713108",
+    "date": "2026-12-12",
+    "time": "12:41:53",
+    "text_en": "The AFU are counterattacking in Dobropillia",
+    "text_ru": "ВСУ наступают в Доброполье",
+    "text": "The AFU are counterattacking in Dobropillia",
+    "side": "ua",
+    "advanceType": "normal",
+    "areaChange": 9.42,
+    "areaEffects": [
+      {
+        "side": "ua",
+        "value": 9.42
+      }
+    ],
+    "areaDisplay": "+9.42 km²",
+    "areaColor": "blue",
+    "focus": {
+      "south": 48.433756553351664,
+      "west": 36.997489929199226,
+      "north": 48.51251065925536,
+      "east": 37.16297149658204
+    },
+    "polygonFids": [
+      "p-1797075665737-y56lvbmey6r"
+    ],
+    "snapshot": "history/advances/adv-1797075713108.json",
+    "beforeAreas": {
+      "ru": 26563.53767651907,
+      "ua": 22780.586973376816
+    }
   }
 ]

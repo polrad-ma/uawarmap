@@ -275,7 +275,7 @@
       "type": "Feature",
       "properties": {
         "name": "Hannivka",
-        "color": "red",
+        "color": "gray",
         "shape": "circle"
       },
       "geometry": {
@@ -1445,7 +1445,7 @@
       "type": "Feature",
       "properties": {
         "name": "Vilcha",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
@@ -2690,7 +2690,7 @@
       "type": "Feature",
       "properties": {
         "name": "Novomykhailivka",
-        "color": "gray",
+        "color": "blue",
         "shape": "circle"
       },
       "geometry": {
